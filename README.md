@@ -6,15 +6,13 @@
   <img src="assets/pills.svg" alt="Python, NumPy, Pillow, ffmpeg, MIT, a new effect daily">
 </p>
 
-## Hi, I'm uenoaya
+Hi, welcome to my profile.<br>
+Glad there's something here you're interested in.<br>
+Give it a ⭐ and follow me, it makes me want to keep updating~
 
-I like making pretty little things to cheer myself up. Lately that means Christmas scenes drawn in code: Python and NumPy, no game engine. A new effect goes up every day until Christmas, and the full source comes with it.
-
-Every light in these videos is a particle. If one of them made your day a little brighter, a ⭐ on the repo makes mine.
-
-**[daily-christmas-code](https://github.com/uenoaya/daily-christmas-code)** has the code, previews and one-line run commands.
-
-## Find me
+Hi，欢迎来到我的主页。<br>
+很高兴这里有你感兴趣的东西。<br>
+点个 ⭐ 关注，我会更有动力更新啦~
 
 Douyin: uenoaya · [TikTok @vyrafx.studio](https://www.tiktok.com/@vyrafx.studio)
 
