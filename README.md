@@ -17,5 +17,5 @@ Hi，欢迎来到我的主页。<br>
 Douyin: uenoaya · [TikTok @vyrafx.studio](https://www.tiktok.com/@vyrafx.studio)
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. See you around.">
+  <img src="assets/footer.svg" width="100%" alt="A snowy row of tiny Christmas trees and a cat in a Santa hat">
 </p>
