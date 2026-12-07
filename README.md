@@ -5,5 +5,3 @@
 <p align="center">
   <img src="assets/pills-3.svg" alt="Python, NumPy, Pillow, ffmpeg, MIT, a new effect daily">
 </p>
-
-Douyin: uenoaya · [TikTok @vyrafx.studio](https://www.tiktok.com/@vyrafx.studio)
